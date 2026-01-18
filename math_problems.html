@@ -1,0 +1,589 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>1-20加减法练习题</title>
+    <style>
+        body {
+            font-family: "Arial", sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+        .page {
+            background-color: white;
+            width: 210mm;
+            min-height: 297mm;
+            padding: 20mm;
+            margin: 10mm auto;
+            box-sizing: border-box;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        @media print {
+            body {
+                background-color: white;
+                margin: 0;
+            }
+            .page {
+                margin: 0;
+                box-shadow: none;
+                page-break-after: always;
+                min-height: auto;
+                height: 100vh;
+            }
+        }
+        h1 {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 40px;
+            margin-top: 0;
+        }
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* 2 columns */
+            column-gap: 40px;
+            row-gap: 30px;
+            font-size: 22px;
+        }
+        .problem {
+            padding: 5px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .footer {
+            position: absolute;
+            bottom: 10mm;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            font-size: 12px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+    <h1>1-20 加减法练习 (第 1 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>9 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 - 18 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 + 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 - 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 + 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 13 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 2 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>9 - 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 - 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>18 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>15 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 - 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 + 11 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>20 - 16 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 + 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>6 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 + 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 - 1 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 3 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>5 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>15 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>20 - 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 + 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 + 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 - 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>18 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>15 - 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 - 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 + 12 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 + 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 17 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 - 11 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 4 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>12 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 - 17 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 - 11 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>20 - 15 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>6 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 13 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 12 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>20 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 + 5 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 5 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>3 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 + 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 - 15 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 + 18 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 14 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 - 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 2 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 6 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>12 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>6 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 + 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 - 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 - 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 - 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 - 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 19 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 - 17 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 - 8 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 7 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>9 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 - 16 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 16 =</span> <span>_____</span></div>
+        <div class="problem"><span>6 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 18 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>18 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 + 16 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 + 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 15 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 + 7 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 8 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>8 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>20 - 13 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>6 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 + 12 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>15 - 13 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 12 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 - 16 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 - 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 5 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 9 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>17 - 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 - 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>18 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 + 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 + 11 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 - 13 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 + 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>18 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>20 - 18 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 + 11 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 - 13 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 1 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 10 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>17 - 16 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 - 12 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 + 14 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 + 14 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 6 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 11 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>15 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>6 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 + 14 =</span> <span>_____</span></div>
+        <div class="problem"><span>20 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>20 - 20 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 16 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>15 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 - 15 =</span> <span>_____</span></div>
+        <div class="problem"><span>18 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 + 4 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 12 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>17 - 13 =</span> <span>_____</span></div>
+        <div class="problem"><span>6 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 - 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 + 15 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 1 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 13 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>16 - 13 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 + 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>15 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 - 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 + 12 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>20 - 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 + 8 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 14 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>3 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 + 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 + 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 - 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 - 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>15 - 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 - 14 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>15 - 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>18 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>15 + 3 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 15 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>15 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 - 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 + 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>18 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>20 - 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 + 15 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 16 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>10 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 + 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 + 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 - 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 18 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>6 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 + 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>8 - 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 - 2 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 17 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>3 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 + 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 - 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 17 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 12 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 + 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 15 =</span> <span>_____</span></div>
+        <div class="problem"><span>18 - 17 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 - 14 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 1 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 18 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>9 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 + 13 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 - 16 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>6 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>10 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 + 17 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 - 13 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 - 10 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 + 7 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 19 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>18 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>20 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>13 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>15 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 + 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>16 + 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>18 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 + 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>15 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 + 3 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+<div class="page">
+    <h1>1-20 加减法练习 (第 20 套)</h1>
+    <div class="problem-grid">
+        <div class="problem"><span>10 - 6 =</span> <span>_____</span></div>
+        <div class="problem"><span>19 + 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>17 - 11 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>9 + 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>1 - 1 =</span> <span>_____</span></div>
+        <div class="problem"><span>6 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>5 - 4 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 - 2 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>7 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>14 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>11 + 8 =</span> <span>_____</span></div>
+        <div class="problem"><span>4 + 5 =</span> <span>_____</span></div>
+        <div class="problem"><span>20 - 9 =</span> <span>_____</span></div>
+        <div class="problem"><span>3 - 3 =</span> <span>_____</span></div>
+        <div class="problem"><span>12 + 7 =</span> <span>_____</span></div>
+        <div class="problem"><span>2 - 2 =</span> <span>_____</span></div>
+    </div>
+    <div class="footer">日期: _______________   分数: _______________</div>
+</div>
+
+</body>
+</html>
